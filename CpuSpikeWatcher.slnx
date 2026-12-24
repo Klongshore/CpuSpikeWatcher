@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CpuSpikeWatcher.App/CpuSpikeWatcher.App.csproj" />
+    <Project Path="src/CpuSpikeWatcher.Core/CpuSpikeWatcher.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CpuSpikeWatcher.Core.Tests/CpuSpikeWatcher.Core.Tests.csproj" />
+  </Folder>
+</Solution>
